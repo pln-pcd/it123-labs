@@ -1,6 +1,6 @@
 # Week 6 – Network Configuration and Management
 
-**Lab report:** [DelaCruz_Dolon_Lab_Week6_1_1.pdf](DelaCruz_Dolon_Lab_Week6_1_1.pdf)
+**Lab report:** [DelaCruz_Dolon_Lab_Week6_1_1.pdf](<DelaCruz_Dolon_Lab_Week6 1 1.pdf>)
 
 ## Summary
 - Set up a VirtualBox NAT Network named `LabNetwork` (192.168.1.0/24, DHCP on) and attached `Ubuntu_Server` to it.
